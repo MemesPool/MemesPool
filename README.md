@@ -10,12 +10,13 @@
   <a href="https://x.com/memespoolHQ"><b>X</b></a> ·
   <a href="https://github.com/MemesPool/protocol-spec"><b>Spec</b></a> ·
   <a href="https://github.com/MemesPool/contracts"><b>Contracts</b></a> ·
+  <a href="https://github.com/MemesPool/audits"><b>Audits</b></a> ·
   <a href="https://github.com/MemesPool/sdk"><b>SDK</b></a> ·
   <a href="https://github.com/MemesPool/mips"><b>MIPs</b></a> ·
   <a href="https://github.com/MemesPool/brand"><b>Brand</b></a>
 </p>
 
-> **Status: live on Elysium mainnet, unaudited.** The contracts are deployed and the code is open. They have not been audited. Do not put in funds you cannot afford to lose.
+> **Status: live on Elysium mainnet, internally reviewed.** The contracts are deployed and the code is open. They have an [internal security review](https://github.com/MemesPool/audits) and no third-party audit yet. Do not put in funds you cannot afford to lose.
 
 ## What is Memes Pool
 
@@ -70,7 +71,8 @@ Pools run on the official Uniswap v4 deployment on Elysium. The other addresses 
 
 | Repo | What it is |
 | --- | --- |
-| [contracts](https://github.com/MemesPool/contracts) | Solidity source for the hook and the verifier, with unit, fuzz, invariant and fork tests, docs and the deployment script. Unaudited. |
+| [contracts](https://github.com/MemesPool/contracts) | Solidity source for the hook and the verifier, with unit, fuzz, invariant and fork tests, docs and the deployment script. |
+| [audits](https://github.com/MemesPool/audits) | The internal security review of the contracts: scope, method, findings MP-01 to MP-08, tests and proof-of-concept code. Not a third-party audit. |
 | [protocol-spec](https://github.com/MemesPool/protocol-spec) | The formal specification: pool key rules, fee grid, eligibility, registry, admin powers, invariants and security considerations. |
 | [sdk](https://github.com/MemesPool/sdk) | Typed TypeScript library on viem: pool keys, tick and liquidity math, PositionManager encoders and registry reads. Version 0.1.0, not on npm. |
 | [mips](https://github.com/MemesPool/mips) | Memes Pool Improvement Proposals, the place where changes to the rules are proposed and argued in public. |
@@ -86,7 +88,7 @@ Pools run on the official Uniswap v4 deployment on Elysium. The other addresses 
 
 ## Take part
 
-The contracts are unaudited, so careful review is the most useful contribution.
+The contracts have only an internal review, so careful review is the most useful contribution.
 
 - Ask about something unclear in the spec with a [spec question](https://github.com/MemesPool/protocol-spec/issues/new?template=spec-question.md).
 - Propose a rule change through a [MIP](https://github.com/MemesPool/mips/blob/main/mips/mip-0001.md). Start from an idea issue and discuss it in public first.
@@ -102,6 +104,7 @@ To report a vulnerability, send a direct message to [@memespoolHQ](https://x.com
 - Docs: https://memespool.xyz/docs
 - X: https://x.com/memespoolHQ
 - Contracts: https://github.com/MemesPool/contracts
+- Audits: https://github.com/MemesPool/audits
 - Protocol spec: https://github.com/MemesPool/protocol-spec
 - SDK: https://github.com/MemesPool/sdk
 - MIPs: https://github.com/MemesPool/mips
